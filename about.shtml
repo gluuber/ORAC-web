@@ -4,8 +4,7 @@
 <head>
   <title>About: NSW ORAC - NSW Ornithological Records Appraisal Committee</title>
 <!--#include virtual="/includes/headtag.html"-->
-</head>
-
+<link rel="canonical" href="https://www.nsworac.org/about.shtml">
 <body>
   <div class="wrapper">
 <!--#include virtual="/includes/header.html"-->

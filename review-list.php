@@ -4,6 +4,7 @@
 <head>
   <title>Review List: NSW ORAC - NSW Ornithological Records Appraisal Committee</title>
 <?php include './includes/headtag.html'; ?>
+<link rel="canonical" href="https://www.nsworac.org/review-list.php">
 <link href="/css/datatables.min.css" rel="stylesheet">
 <!-- Bootstrap CSS -->
 <link href="/css/bootstrap.min.css" rel="stylesheet">
