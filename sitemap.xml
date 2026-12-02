@@ -2,22 +2,42 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
   <url>
     <loc>https://www.nsworac.org/index.shtml</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-07-04</lastmod>
   </url>
   <url>
     <loc>https://www.nsworac.org/about.shtml</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-07-04</lastmod>
   </url>
   <url>
     <loc>https://www.nsworac.org/cases.shtml</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-07-04</lastmod>
   </url>
   <url>
     <loc>https://www.nsworac.org/review-list.php</loc>
-    <lastmod>2026-06-19</lastmod>
+    <lastmod>2026-07-04</lastmod>
   </url>
   <url>
     <loc>https://www.nsworac.org/submission.shtml</loc>
-    <lastmod>2026-06-11</lastmod>
+    <lastmod>2026-07-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsworac.org/src/NSW_ORAC_Index_of_Cases.pdf</loc>
+    <lastmod>2026-07-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsworac.org/src/NSW_ORAC_URR_Form.doc</loc>
+    <lastmod>2026-07-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsworac.org/src/NSW_ORAC_rules.pdf</loc>
+    <lastmod>2026-07-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsworac.org/src/NSW_ORAC_Review_List.pdf</loc>
+    <lastmod>2026-07-04</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nsworac.org/src/NSW_ORAC_guidelines_for_submissions.pdf</loc>
+    <lastmod>2026-07-04</lastmod>
   </url>
 </urlset>

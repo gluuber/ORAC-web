@@ -77,7 +77,7 @@
                 $conn->close();
 
                 // Write static file for ssi
-                $handle = fopen("../../includes/" . $section . "-intro.txt", "w") or die("Cannot open file");
+                $handle = fopen("../../includes/" . $section . "-intro.html", "w") or die("Cannot open file");
                 fwrite($handle, "<!-- ssitem: " . $section ."-intro.html -->\n\n" . $intro_text . "\n\n<!-- /ssitem: " . $section ."-intro.html -->");
                 fclose($handle);
 
