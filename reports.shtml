@@ -4,7 +4,7 @@
 <head>
   <title>Reports: NSW ORAC - NSW Ornithological Records Appraisal Committee</title>
 <link href="/css/datatables.min.css" rel="stylesheet">
-<style>td>a { color: #428bca !important; }thead { font-weight: bold; }tr:nth-child(even) {background-color: #f2f2f2 !important;border-bottom: 1px solid #ddd !important;border-top: 1px solid #ddd !important;}</style>
+<style>td>a { color: #428bca !important; }thead { font-weight: bold; }tbody tr:nth-child(odd) {background-color: #f2f2f2 !important;border-bottom: 1px solid #ddd !important;border-top: 1px solid #ddd !important;}</style>
 <!--#include virtual="/includes/headtag.html"-->
 <link rel="canonical" href="https://www.nsworac.org/reports.shtml">
 <body>
