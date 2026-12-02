@@ -71,6 +71,10 @@
                         $dataset = 'submission';
                         $title = 'Make a Submission';
                         break;
+                    case 'reports':
+                        $dataset = 'reports';
+                        $title = 'Annual Reports';
+                        break;
                     case 'barc':
                         $dataset = 'barc';
                         $title = 'Index of BARC Cases';

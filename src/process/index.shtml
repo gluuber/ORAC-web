@@ -76,6 +76,7 @@
                 <p><a href="update-intros.php?dataset=case" class="w3-button w3-white w3-round">Index of Cases</a></p>
                 <p><a href="update-intros.php?dataset=review" class="w3-button w3-white w3-round">Review List</a></p>
                 <p><a href="update-intros.php?dataset=submission" class="w3-button w3-white w3-round">Make a Submission</a></p>
+                <p><a href="update-intros.php?dataset=reports" class="w3-button w3-white w3-round">Annual Reports</a></p>
                 <p><a href="update-intros.php?dataset=barc" class="w3-button w3-white w3-round">Index of BARC Cases</a></p>
             </div>
         </div>
@@ -105,6 +106,7 @@
                 <li><a href="/cases.shtml">Index of Cases</a> - Currently contains no text</li>
                 <li><a href="/review-list.php">Review List</a></li>
                 <li><a href="/submission.shtml">Make a Submission</a></li>
+                <li><a href="/reports.shtml">Annual Reports</a></li>
                 <li><a href="/barc-cases.shtml">Index of BARC Cases</a> - Currently contains no text</li>
             </ul>
 
