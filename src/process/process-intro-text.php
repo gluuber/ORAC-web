@@ -53,7 +53,7 @@
                 if ($response) {
                     $rid = $_POST['rid'];
                     $section  = $_POST['section'];
-                    $intro_text = $_POST['intro_text'];
+                    $intro_text = cleanInput($_POST['intro_text']);
                     $current_date = date('Y-m-d H:i:s');
 
                     // 3. Bind parameters ('ssi' means string, string, integer)
@@ -108,6 +108,9 @@
                     case 'submission':
                         $exists = true;
                         break;
+                    case 'reports':
+                        $exists = true;
+                        break;
                     case 'barc':
                         $exists = true;
                         break;
@@ -115,6 +118,21 @@
                         break;
                 }
                 return $exists;
+            }
+
+            /**
+             * Clean the input data by removing any potentially harmful SQL statements.
+             *
+             * @param string $data
+             * @return string
+             */
+            function cleanInput($data)
+            {
+                $pattern = '/\b(SELECT|INSERT\s+INTO|UPDATE|DELETE\s+FROM|CREATE\s+TABLE|ALTER\s+TABLE|DROP\s+TABLE|TRUNCATE\s+TABLE)\b[\s\S]*?;/i';
+                $cleanedContent = preg_replace($pattern, '', $data);
+                $cleanedContent = preg_replace("/(^[\r\n]*|[\r\n]+)[\s\t]*[\r\n]+/", "\n", $cleanedContent);
+
+                return $cleanedContent;
             }
 
             ?>
