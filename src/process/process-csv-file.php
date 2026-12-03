@@ -126,7 +126,7 @@ if (isset($_POST['submit']) && $_FILES['uploaded_file']['error'] === UPLOAD_ERR_
         $count = 1000;
         echo 'Preparing data...<br>';
         foreach ($csv as $row => $record) {
-            if ($row > 1) {
+            if ($row > 0) {
                 $conn = new mysqli(MYSQL_HOST, MYSQL_USER, MYSQL_PASSWORD, MYSQL_DATABASE);
                 if ($conn->connect_error) {
                     die("Connection failed: " . $conn->connect_error);
