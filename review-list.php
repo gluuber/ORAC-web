@@ -121,6 +121,7 @@ td.italic-col { font-style: italic; }
   document.getElementById("cases-button").className = "";
   document.getElementById("review-list-button").className = "active";
   document.getElementById("submission-button").className = "";
+  document.getElementById("reports-button").className = "";
 </script>
 </body>
 

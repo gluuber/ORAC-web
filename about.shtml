@@ -32,6 +32,7 @@
   document.getElementById("cases-button").className = "";
   document.getElementById("review-list-button").className = "";
   document.getElementById("submission-button").className = "";
+  document.getElementById("reports-button").className = "";
 </script>
 </body>
 
