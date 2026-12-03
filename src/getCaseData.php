@@ -35,7 +35,8 @@ if ($result->num_rows > 0) {
   // output data of each row
   while ($row = $result->fetch_assoc()) {
     $date = date_create($row["sightingdate"]);
-    $json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'j M Y') . '","'. $row["decision"] . '"  ],';
+    //$json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'j M Y') . '","'. $row["decision"] . '"  ],';
+    $json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'Y-m-d') . '","'. $row["decision"] . '"  ],';
   }
 }
 $conn->close();
