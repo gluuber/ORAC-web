@@ -18,6 +18,7 @@
 div.dt-length { margin-left:60px!important; }
 div.dt-search { margin-right:60px!important; }
 label {margin-left: 5px!important;}
+td.italic-col { font-style: italic; }
 </style>
 </head>
 
@@ -98,6 +99,9 @@ label {margin-left: 5px!important;}
         "pageLength": 30,
         columnDefs: [
           { type: 'natural', targets: 0 }
+        ],
+        columnDefs: [
+          { targets: 1, className: 'italic-col' }
         ]
       });
     });
