@@ -9,6 +9,7 @@
 <link rel="canonical" href="https://www.nsworac.org/cases.shtml">
 <style>
 label {margin-left: 5px!important;}
+td.italic-col { font-style: italic; }
 </style>
 </head>
 
@@ -78,10 +79,14 @@ label {margin-left: 5px!important;}
         //"order": [[ 2, "asc" ]],
         "info": false,
         columnDefs: [
-          { type: 'natural', targets: 0 }
-        ]
-      });
+          { type: 'natural', targets: 0}
+      ],
+      columnDefs: [
+        { targets: 3, className: 'italic-col' }
+      ]
     });
+  });
+
 
     /*
     $(document).ready(function() {
