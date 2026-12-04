@@ -529,7 +529,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 562,721,Great Shearwater,Ardenna gravis,off Port Stephens,2011-11-20,Accepted,6
 563,742,South Polar Skua,Stercorarius maccormicki,off Sydney,2012-04-14,Accepted,5
 564,745,Least Sandpiper,Calidris minutilla,Tuross Estuary,2011-01-24,Not Accepted,x
-565,746,Little Stint,Calidris minuta,Tuross Estuary,2012-03-05,Not Accepted,2
+565,746,Little Stint,Calidris minuta,Tuross Estuary,2012-03-05,Not Accepted,x
 566,749,Temminck's Stint,Calidris temminckii,Tuross Estuary,2012-04-09,Not Accepted,x
 567,764,Baird's Sandpiper,Calidris bairdii,Tuross Estuary,2012-07-09,Not accepted,x
 568,,Little Curlew,Numenius minutus,Ballina,2012-04-06,Accepted,1
@@ -736,7 +736,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 768,,Bulwer's Petrel,Bulweria bulwerii,Cronulla RSL Club,2020-01-28,Accepted,5
 769,,Soft-plumaged Petrel,Pterodroma mollis,off Port Stephens,2020-09-13,Accepted,12
 770,,Red-footed Booby,Sula sula,"Shoal Bay, Port Stephens",2019-04-24,Accepted,12
-771,,Little Stint,Calidris minuta,"Farquhar Inlet, Old Bar",2018-12-01,Accepted,3
+771,,Little Stint,Calidris minuta,"Farquhar Inlet, Old Bar",2018-12-01,Accepted,2
 772,,Fairy Tern,Sternula nereis,"Quibray Bay, Kurnell",2020-10-17,Accepted,6
 773,,Black-winged Petrel,Pterodroma nigripennis,off Green Cape,2009-11-29,Accepted,10
 774,,Great Frigatebird,Fregata minor,Lord Howe Island,2021-03-16,Accepted,8
@@ -936,6 +936,6 @@ BARC.0463,463,Northern Shoveler,Anas clypeata,Kempsey,2004-05-25,Accepted,7
 BARC.0755,755,New Caledonian Storm Petrel,Fregretta lineata,Britannia Seamount,2012-04-15,Accepted,2
 BARC.0837,837,Collared Petrel,Pterodroma brevipes,Britannia Seamount,2014-04-12,Accepted,4
 BARC.0982,982,Semipalmated Plover,Charadrius semipalmatus,"Airport Pond, Lord Howe Island",2017-03-29,Accepted,3
-BARC.1422,1422,American Golden Plover,Pluvialis dominica,Blue Bay,2025-12-17,Not accepted,x
-BARC.1431,1431,Subantarctic Shearwater,Puffinus elegans,Ulladulla,2026-01-26,Not accepted,x
-BARC.1448,1448,Cocos Booby,Sula brewsteri,Marks Point,2026-05-25,Accepted,1
+940,1422,American Golden Plover,Pluvialis dominica,Blue Bay,2025-12-17,Not accepted,x
+941,1431,Subantarctic Shearwater,Puffinus elegans,Ulladulla,2026-01-26,Not accepted,x
+942,1448,Cocos Booby,Sula brewsteri,Marks Point,2026-05-25,Accepted,1
