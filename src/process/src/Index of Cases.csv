@@ -106,10 +106,10 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 106,,Black-throated Finch,Poephila cincta,Swanbrook Inverell,1992-11-13,Accepted,1
 107,,Oriental Pratincole,Glareola maldivarum,Macksville,1992-12-10,Accepted,1
 108,,Great Frigatebird,Fregata minor,Nambucca Heads,1981-02-15,Accepted,2
-109,,Common Diving Petrel,Pelecanoides urinatrix,Sydney northern beaches,1992-08-12,Accepted,3
+109,,Common Diving Petrel,Pelecanoides urinatrix,Sydney northern beaches,1992-08-12,Accepted,2
 110,,Black-winged Petrel,Pterodroma nigripennis,Mangrove Mountain,1992-04-03,Accepted,1
 111,,Light-mantled Sooty Albatross,Phoebetria palpebrata,Newport Beach,1991-06-10,Accepted,1
-112,,Common Diving Petrel,Pelecanoides urinatrix,off South West Rocks,1993-08-15,Accepted,4
+112,,Common Diving Petrel,Pelecanoides urinatrix,off South West Rocks,1993-08-15,Accepted,3
 113,,White-necked Petrel,Pterodroma cervicalis,off Wollongong,1990-01-21,Accepted,3
 114,,Australian Swiftlet,Aerodramus terraereginae,Lismore,1992-11-21,Accepted,2
 115,,Brown Booby,Sula leucogaster,"Boat Harbour, Kurnell",1993-01-26,Accepted,3
@@ -127,7 +127,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 127,,Eastern Yellow Wagtail,Motacilla tschutschensis,Kooragang Island,1993-02-21,Accepted,1
 128,175,Greater Yellowlegs,Tringa melanoleuca,Pitt Town Lagoon,1993-10-09,Not accepted,x
 129,174,Pheasant-tailed Jacana,Hydrophasianus chirurgus,Murwillumbah,1993-08-17,Not accepted,x
-130,,Common Diving Petrel,Pelecanoides urinatrix,off Wollongong,1993-04-23,Accepted,5
+130,,Common Diving Petrel,Pelecanoides urinatrix,off Wollongong,1993-04-23,Accepted,4
 131,,Lesser Crested Tern,Thalasseus bengalensis,"Long Reef, Sydney",1993-05-31,Not accepted,x
 132,,Arctic Tern,Sterna paradisaea,off Wollongong,1993-06-27,Accepted,2
 133,,Royal Albatross,Diomedea epomophora (sensu lato),off Wollongong,1993-10-20,Accepted,3
@@ -173,7 +173,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 173,189,American Golden Plover,Pluvialis dominica,West Byron Wetlands,1994-11-08,Accepted,1
 174,,American Golden Plover,Pluvialis dominica,Sandon River,1994-11-14,Withdrawn,x
 175,,Common Diving Petrel,Pelecanoides urinatrix,Marley Beach,1993-07-08,Not confirmed (not assessed),x
-176,,Common Diving Petrel,Pelecanoides urinatrix,"Long Reef, Sydney",1993-07-03,Accepted,6
+176,,Common Diving Petrel,Pelecanoides urinatrix,"Long Reef, Sydney",1993-07-03,Accepted,5
 177,,Brown Booby,Sula leucogaster,Ballina,1995-02-15,Not confirmed (not assessed),x
 178,,Grey Ternlet,Procelsterna albivitta,East Ballina Lighthouse,1995-03-08,Accepted,3
 179,,Black Noddy,Anous minutus,Ballina,1995-02-15,Not confirmed (not assessed),x
@@ -184,7 +184,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 184,,Royal Albatross,Diomedea epomophora (sensu lato),Wollongong Light-house,1994-07-16,Not accepted,x
 185,,Grey-headed Albatross,Thalassarche chrysostoma,Wollongong Light-house,1994-07-16,Not accepted,x
 186,,Common Noddy,Anous stolidus,Wollongong,1995-03-11,Not confirmed (not assessed),x
-187,,Common Diving Petrel,Pelecanoides urinatrix,off Wollongong,1993-06-27,Accepted,7
+187,,Common Diving Petrel,Pelecanoides urinatrix,off Wollongong,1993-06-27,Accepted,6
 188,,Red-backed Buttonquail,Turnix maculosus,Nymboida NP,1993-03-06,Accepted,3
 189,,Red-backed Buttonquail,Turnix maculosus,Mangrove Mountain,1994-12-26,Accepted,4
 190,,Streaked Shearwater,Calonectris leucomelas,off Wollongong,1993-03-28,Accepted,6
@@ -848,7 +848,7 @@ ORAC Case,BARC Case,IOC English name,Scientific name,Location,Date,Decision,Tall
 883,,South Polar Skua,Stercorarius maccormicki,off Sydney,2024-11-16,Accepted,16
 884,,Southern Fulmar,Fulmarus glacialoides,off Sydney,2024-06-15,Accepted,12
 885,,Bulwer's Petrel,Bulweria bulwerii,east of Evans Head,2025-02-08,Accepted,8
-886,1345,Green Sandpiper,Tringa ochropus,"GoogongDam, Yarrow",2024-11-04,Accepted,1
+886,1345,Green Sandpiper,Tringa ochropus,"Googong Dam, Yarrow",2024-11-04,Accepted,1
 887,,Torresian Imperial Pigeon,Ducula spilorrhoa,SE of Grafton,2025-01-20,Not accepted,x
 888,,White-bellied Storm Petrel,Fregetta grallaria,off Yamba,2025-02-22,Accepted,12
 889,,Buff-breasted Paradise Kingfisher,Tanysiptera sylvia,Rosebery,2024-12-28,Not accepted,x
