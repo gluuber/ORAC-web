@@ -15,6 +15,7 @@
   location
   sightingdate
   decision
+  tally
 */
 
 require_once '../mysql.connection.php';
@@ -36,7 +37,7 @@ if ($result->num_rows > 0) {
   while ($row = $result->fetch_assoc()) {
     $date = date_create($row["sightingdate"]);
     //$json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'j M Y') . '","'. $row["decision"] . '"  ],';
-    $json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'Y-m-d') . '","'. $row["decision"] . '"  ],';
+    $json .= '["'. $row["orac_case_number"] . '","'. $row["barc_case_number"] . '","'. $row["species_name"] . '","'. $row["scientific_name"] . '","'. $row["location"] . '","'. date_format($date, 'Y-m-d') . '","'. $row["decision"] . '","'. $row["tally"] . '"  ],';
   }
 }
 $conn->close();

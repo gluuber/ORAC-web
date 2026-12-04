@@ -91,6 +91,7 @@ if (isset($_POST['submit']) && $_FILES['uploaded_file']['error'] === UPLOAD_ERR_
                 . "`location` varchar(255) NOT NULL DEFAULT '' COMMENT 'The location where the sighting event happened.',"
                 . "`sightingdate` datetime DEFAULT NULL,"
                 . "`decision` varchar(255) NOT NULL DEFAULT '' COMMENT 'The outcome, if any, of the sighting review.',"
+                . "`tally` varchar(255) NOT NULL DEFAULT '' COMMENT 'The tally of confirmed sightings',"
                 . "PRIMARY KEY (`rid`)"
                 . ") ENGINE=InnoDB  DEFAULT CHARSET=utf8 COMMENT='The base table for records.' AUTO_INCREMENT=1000";
         } else if (MYSQL_TABLE == 'orac_review_list') {
@@ -142,7 +143,8 @@ if (isset($_POST['submit']) && $_FILES['uploaded_file']['error'] === UPLOAD_ERR_
                         . "'" . mysqli_real_escape_string($conn, $record[3]) . "',"
                         . "'" . mysqli_real_escape_string($conn, $record[4]) . "',"
                         . "'" . date("Y-m-d H:i:s", strtotime($record[5])) . "',"
-                        . "'" . $record[6] . "'"
+                        . "'" . $record[6] . "',"
+                        . "'" . $record[7] . "'"
                         . ")";
                 } else if (MYSQL_TABLE == 'orac_review_list') {
                     $query = "INSERT INTO " . MYSQL_TABLE . " "

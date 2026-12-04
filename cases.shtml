@@ -39,6 +39,7 @@ td.italic-col { font-style: italic; }
                   <th>Location</th>
                   <th>Sighting date</th>
                   <th>Decision</th>
+                  <th>Tally</th>
                   <!--<th>Reference</th>-->
                 </tr>
               </thead>
@@ -51,6 +52,7 @@ td.italic-col { font-style: italic; }
                   <th>Location</th>
                   <th>Sighting date</th>
                   <th>Decision</th>
+                  <th>Tally</th>
                   <!--<th>Reference</th>-->
                 </tr>
               </tfoot>
@@ -103,7 +105,8 @@ td.italic-col { font-style: italic; }
               }
               return data;
             }},
-            { "data": 6 }
+            { "data": 6 },
+            { "data": 7 }
           ]
         });
       });
